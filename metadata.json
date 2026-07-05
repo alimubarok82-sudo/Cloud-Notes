@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Notes",
+  "description": "A modern cloud note-taking web application backed by Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
